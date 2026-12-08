@@ -2,29 +2,29 @@
   "cliente": "Lunar",
   "cor": "#EA8425",
   "letra": "L",
-  "atualizado": "07/12/2026",
+  "atualizado": "08/12/2026",
   "meta": {
     "cplBom": 10.0,
     "cplMedio": 18.0,
     "d1": {
-      "spend": 9.44,
-      "leads": 0,
-      "cpl": null
+      "spend": 19.29,
+      "leads": 2,
+      "cpl": 9.64
     },
     "d7": {
-      "spend": 15.25,
-      "leads": 0,
-      "cpl": null
+      "spend": 34.55,
+      "leads": 2,
+      "cpl": 17.27
     },
     "d14": {
-      "spend": 123.5,
-      "leads": 12,
-      "cpl": 10.29
+      "spend": 142.8,
+      "leads": 14,
+      "cpl": 10.2
     },
     "d30": {
-      "spend": 355.93,
-      "leads": 68,
-      "cpl": 5.23
+      "spend": 367.13,
+      "leads": 65,
+      "cpl": 5.65
     }
   },
   "google": {
